@@ -1,0 +1,2 @@
+Welcome to the BasicThings wiki!
+In this repository you will be able to find a few basic programs of python we are taught in school. Though pretty basic, they might help a few highschoolers or college students out there. These programs basically test your logic in for loops, while loops, indexing; etc.
